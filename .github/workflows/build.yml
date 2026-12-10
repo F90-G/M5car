@@ -14,7 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: current
-      - run: unzip M5CarFabric.zip
+      - run: unzip "M5CarFabric (1).zip"
       - run: gradle -p M5CarFabric build
       - run: gh release create "v${{ github.run_number }}" M5CarFabric/build/libs/M5CarFabric.jar --title M5Car --notes "Fabric mod"
         env:
