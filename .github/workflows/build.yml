@@ -14,8 +14,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: current
-      - run: unzip M5Car.zip
-      - run: gradle -p M5Car build
-      - run: gh release create "v${{ github.run_number }}" M5Car/build/libs/M5Car.jar --title M5Car --notes "M5 G90 plugin"
+      - run: unzip M5CarFabric.zip
+      - run: gradle -p M5CarFabric build
+      - run: gh release create "v${{ github.run_number }}" M5CarFabric/build/libs/M5CarFabric.jar --title M5Car --notes "Fabric mod"
         env:
           GH_TOKEN: ${{ github.token }}
